@@ -1,11 +1,12 @@
-import { SplitText } from "gsap-trial/SplitText";
+import { SplitText } from "./CustomSplitText";
 import gsap from "gsap";
 import { smoother } from "../Navbar";
 
 export function initialFX() {
   document.body.style.overflowY = "auto";
   smoother.paused(false);
-  document.getElementsByTagName("main")[0].classList.add("main-active");
+  const mainEl = document.getElementsByTagName("main")[0];
+  if (mainEl) mainEl.classList.add("main-active");
   gsap.to("body", {
     backgroundColor: "#0b080c",
     duration: 0.5,
@@ -13,7 +14,7 @@ export function initialFX() {
   });
 
   var landingText = new SplitText(
-    [".landing-info h3", ".landing-intro h2", ".landing-intro h1"],
+    ".landing-info h3, .landing-intro h2, .landing-intro h1",
     {
       type: "chars,lines",
       linesClass: "split-line",

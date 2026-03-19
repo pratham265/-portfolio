@@ -32,7 +32,15 @@ h6 {
   font-family: "Geist", sans-serif;
 }
 body {
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+#smooth-wrapper {
+  overflow: visible;
+  height: auto;
+}
+#smooth-content {
+  overflow: visible;
 }
 a {
   color: inherit;

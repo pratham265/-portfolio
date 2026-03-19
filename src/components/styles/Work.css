@@ -85,6 +85,30 @@
 .work-info > p {
   width: 90%;
 }
+.work-category {
+  font-size: 13px !important;
+  opacity: 0.5;
+}
+.work-period {
+  font-size: 12px !important;
+  color: var(--accentColor) !important;
+  opacity: 0.8;
+  margin-top: 5px !important;
+}
+.work-highlights {
+  margin-top: 12px;
+}
+.work-highlights ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.work-highlights li {
+  font-size: 12px;
+  font-weight: 200;
+  color: #adacac;
+  line-height: 1.6;
+  margin-bottom: 5px;
+}
 .work-image {
   display: flex;
   width: 100%;

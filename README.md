@@ -1,6 +1,6 @@
-# My Portfolio Wesbite - Overview 🚀
+# Pratham Jaiswal - Portfolio Website 🚀
 
-This repository contains the open source version of my porfolio website.
+This repository contains my open source portfolio website.
 Do check it out!
 
 ## Instructions 🛠️
@@ -14,3 +14,4 @@ I have modified the gsap club plugins with the trial plugins, but with the trial
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
+Copyright (c) 2025 Pratham Jaiswal

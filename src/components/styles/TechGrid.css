@@ -1,0 +1,89 @@
+.techgrid-section {
+  margin: auto;
+  padding: 80px 0 60px;
+}
+
+.techgrid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.techgrid-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 30px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.techgrid-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    rgba(194, 164, 255, 0.05) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.techgrid-card:hover {
+  border-color: rgba(194, 164, 255, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  transform: translateY(-3px);
+}
+
+.techgrid-card h4 {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--accentColor);
+  margin: 0 0 20px 0;
+  text-transform: uppercase;
+}
+
+.techgrid-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.techgrid-tag {
+  font-size: 14px;
+  font-weight: 400;
+  padding: 6px 16px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.techgrid-card:hover .techgrid-tag {
+  border-color: rgba(194, 164, 255, 0.2);
+}
+
+/* Responsive */
+@media only screen and (max-width: 1200px) {
+  .techgrid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .techgrid-container {
+    grid-template-columns: 1fr;
+  }
+  .techgrid-section {
+    padding: 40px 0;
+  }
+  .techgrid-card {
+    padding: 20px;
+  }
+}

@@ -20,10 +20,26 @@
 }
 .what-box h2 {
   font-size: calc(4vw + 25px);
-  line-height: calc(4vw + 20px);
+  line-height: 1.2;
   font-weight: 600;
   margin-right: 10%;
   margin-bottom: 100px;
+  display: block;
+  width: fit-content;
+  max-width: 300px;
+}
+
+.what-box h2 div {
+  display: block;
+  line-height: 1.2;
+}
+
+.what-box h2 div:first-child {
+  flex-wrap: wrap;
+}
+
+.what-box h2 div:last-child {
+  margin-top: 10px;
 }
 
 .hat-h2 {
